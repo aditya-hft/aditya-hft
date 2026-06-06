@@ -8,7 +8,7 @@ Building India's fastest matching engine from Talegaon. Target: Quadeye/Tower/Al
 
 **Featured:** 
 - [`kafka-cpp`](https://github.com/aditya-hft/kafka-cpp) - Kafka from scratch, 8.2us p99, 10M/sec
-- `0ms-leetcode` - 222+ solved, 20x Hard in 0ms
+- `0ms-leetcode` - 222+ solved, 47x Hard in 0ms
 
 **Contact:** Available for 15-min tech screen this week  
 **Loom  https://www.loom.com/share/df5d982b411b436cad0c7f8fd312c639 **Phone:** +91-8379087214
